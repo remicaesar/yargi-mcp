@@ -38,7 +38,7 @@ class DanistayApiClient:
                 "X-Requested-With": "XMLHttpRequest",
             },
             timeout=request_timeout,
-            verify=False 
+            verify=True
         )
 
     def _prepare_keywords_for_api(self, keywords: List[str]) -> List[str]:

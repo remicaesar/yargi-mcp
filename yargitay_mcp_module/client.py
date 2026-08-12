@@ -45,7 +45,7 @@ class YargitayOfficialApiClient:
                 "Referer": f"{self.BASE_URL}/" # Some APIs might check referer
             },
             timeout=request_timeout,
-            verify=False # SSL verification disabled as per original user code - use with caution
+            verify=True
         )
 
     async def search_detailed_decisions(

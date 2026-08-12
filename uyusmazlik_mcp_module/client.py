@@ -51,7 +51,7 @@ class UyusmazlikApiClient:
                 "Referer": self.BASE_URL + "/",
             },
             timeout=request_timeout,
-            verify=False,
+            verify=True,
             follow_redirects=True,
         )
 

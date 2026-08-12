@@ -1789,7 +1789,7 @@ def get_or_create_health_check_client() -> httpx.AsyncClient:
     if _health_check_client is None:
         _health_check_client = httpx.AsyncClient(
             timeout=10.0,
-            verify=False,
+            verify=True,
             follow_redirects=True
         )
     return _health_check_client
@@ -1835,7 +1835,7 @@ async def check_government_servers_health() -> Dict[str, Any]:
                 "X-Requested-With": "XMLHttpRequest"
             },
             timeout=30.0,
-            verify=False
+            verify=True
         ) as client:
             response = await client.post(
                 "https://karararama.yargitay.gov.tr/aramalist",

@@ -113,7 +113,7 @@ class EmsalApiClient:
                 "X-Requested-With": "XMLHttpRequest",
             },
             timeout=request_timeout,
-            verify=False # As per user's original FastAPI code
+            verify=True
         )
         self._bucket = _TokenBucket(
             capacity=self._DEFAULT_CAPACITY,
